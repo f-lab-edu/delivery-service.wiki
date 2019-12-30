@@ -1,1 +1,1 @@
-Welcome to the delievery-service wiki!
+Welcome to the delivery-service wiki!
