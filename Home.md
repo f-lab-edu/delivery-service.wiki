@@ -13,3 +13,6 @@
   - 배달원들의 실시간 정산 시스템 구축
 - 배달현황 안내
   - 배달 상황에 따라 안내 내용 전달(ex. 배달 준비중 -> 배달 출발 -> 배달 완료)
+
+## ERD
+![Delivery_Service ERD](https://user-images.githubusercontent.com/30804139/71611045-6aec7380-2bd9-11ea-9a2e-f7a71e6599f5.jpg)
