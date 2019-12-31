@@ -15,4 +15,4 @@
   - 배달 상황에 따라 안내 내용 전달(ex. 배달 준비중 -> 배달 출발 -> 배달 완료)
 
 ## ERD
-![](https://user-images.githubusercontent.com/30804139/71611097-d20a2800-2bd9-11ea-9893-144b10348891.png)
+![ERD 설계](https://user-images.githubusercontent.com/30804139/71611097-d20a2800-2bd9-11ea-9893-144b10348891.png)
