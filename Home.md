@@ -72,4 +72,5 @@
 - 시니어 분들의 경우 하나의 사업장에서 현장 접수 받고 이동하는 것이 아니라 중개 플랫폼을 활용함으로써 효율적인 시간관리가 가능하게 만들기 위함입니다.
 
 # ERD
-![](https://user-images.githubusercontent.com/30804139/71611097-d20a2800-2bd9-11ea-9893-144b10348891.png)
+![](https://user-images.githubusercontent.com/30804139/72680512-03ea1c80-3afe-11ea-968d-662e65e67ecb.png)
+컬럼별 세부내용 참고 : https://docs.google.com/spreadsheets/d/1-hxCq8ttW-1nrrZKbG3yMkEug2MRrWfw9p_enNTWiyY/edit?usp=sharing
