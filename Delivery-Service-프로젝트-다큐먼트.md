@@ -1,5 +1,10 @@
 # Usecase
 "누가 어떤 이유로 무엇이 필요하다" 형식으로 작성
+
+## Blog 글 작성
+- 전략패턴(Strategy Pattern)를 이용해 코드 리팩토링 : https://naming0617.tistory.com/33
+- Spring Transaction 관리 : https://naming0617.tistory.com/32
+
 ## Usecase(사용자)
 **[로그인 및 회원가입 관련]**
 1. 고객 정보를 저장하기 위한 회원가입 기능 필요  
